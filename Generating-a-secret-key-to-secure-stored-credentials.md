@@ -1,1 +1,1 @@
-tbd
+Base64 encoded secret has to have prefix "speedster:" (10 bytes)
